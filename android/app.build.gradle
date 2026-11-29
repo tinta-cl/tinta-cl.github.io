@@ -1,0 +1,28 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'cl.tinta.app'
+    compileSdk 34
+    defaultConfig {
+        applicationId "cl.tinta.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+    signingConfigs {
+        release {
+            storeFile file('tinta.keystore')
+            storePassword 'tintacl2026'
+            keyAlias 'tinta'
+            keyPassword 'tintacl2026'
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.release }
+    }
+    lint { checkReleaseBuilds false; abortOnError false }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

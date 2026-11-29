@@ -2,7 +2,7 @@ name: APK de Tinta
 on:
   push:
     paths:
-      - 'apk/*.zip'
+      - 'android/**'
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,8 +11,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Descomprimir el proyecto
-        run: unzip -o apk/tinta-android.zip -d proyecto
+      - name: Armar el proyecto Android
+        run: |
+          P=proyecto; M=$P/app/src/main
+          mkdir -p $M/java/cl/tinta/app $M/res/values $M/res/mipmap-xxxhdpi $M/res/mipmap-xxhdpi
+          cp android/settings.gradle android/build.gradle android/gradle.properties $P/
+          cp android/app.build.gradle $P/app/build.gradle
+          cp android/AndroidManifest.xml $M/
+          cp android/strings.xml android/themes.xml $M/res/values/
+          cp android/MainActivity.java $M/java/cl/tinta/app/
+          base64 -d android/keystore.b64 > $P/app/tinta.keystore
+          cp icon-192.png $M/res/mipmap-xxxhdpi/ic_launcher.png
+          cp icon-192.png $M/res/mipmap-xxhdpi/ic_launcher.png
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
