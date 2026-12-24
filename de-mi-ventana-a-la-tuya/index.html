@@ -118,7 +118,7 @@ button:focus-visible{outline:3px solid var(--luz);outline-offset:4px}
 #musica[aria-pressed=false] b{animation:none;transform:scaleY(.25)}
 @keyframes barra{50%{transform:scaleY(.35)}}
 </style>
-<button id="musica" aria-label="Música" aria-pressed="true"><i aria-hidden="true"><b></b><b></b><b></b></i></button>
+<button id="musica" aria-label="Musica prueba4" aria-pressed="true"><i aria-hidden="true"><b></b><b></b><b></b></i></button>
 <section id="lejos">
 <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Dos casitas lejos una de la otra en una noche nevada, unidas por una guirnalda de luces">
 <rect width="1200" height="800" fill="url(#gCielo)"/>
@@ -362,8 +362,8 @@ const estado=e=>{if(e.data===3)carga=true;
  if(e.data===1){fase='sonando';$('disco').classList.remove('espera');suena=true;$('musica').setAttribute('aria-pressed',true);if(vol){vol.gain.setTargetAtTime(0,ac.currentTime,.25);setTimeout(()=>{if(fase==='sonando')ac.suspend().catch(()=>{})},1200)}clearTimeout(guarda);guarda=setTimeout(guardar,8000)}
  else if(e.data===2){suena=false;$('musica').setAttribute('aria-pressed',false)}};
 window.onYouTubeIframeAPIReady=()=>{const p=new YT.Player('yt',{width:'100%',height:'100%',videoId:'IR-RN3_1dgo',playerVars:{playsinline:1,rel:0,loop:1,playlist:'IR-RN3_1dgo'},
- events:{onReady:()=>{yt=p},onStateChange:estado,onAutoplayBlocked:pide,onError:()=>{yt=null;guardar();$('sitio').style.display='none';if(ac&&(fase==='cancion'||fase==='sonando')){ac.resume().catch(()=>{});desdeCero();compas=12;aBase()}}}})};
-{const k=document.createElement('script');k.src='https://www.youtube.com/iframe_api';k.onerror=()=>{$('sitio').style.display='none'};document.head.append(k)}
+ events:{onReady:()=>{yt=p;$('musica').setAttribute('aria-label','Musica prueba4 lista')},onStateChange:estado,onAutoplayBlocked:pide,onError:e=>{$('musica').setAttribute('aria-label','Musica prueba4 error '+e.data);yt=null;guardar();$('sitio').style.display='none';if(ac&&(fase==='cancion'||fase==='sonando')){ac.resume().catch(()=>{});desdeCero();compas=12;aBase()}}}})};
+{const k=document.createElement('script');k.src='https://www.youtube.com/iframe_api';k.onerror=()=>{$('musica').setAttribute('aria-label','Musica prueba4 sin script');$('sitio').style.display='none'};document.head.append(k)}
 const mesa=c=>{ac=c;sal=ac.createDynamicsCompressor();sal.threshold.value=-14;sal.ratio.value=4;sal.connect(ac.destination);
  ruido=ac.createBuffer(1,ac.sampleRate*.4,ac.sampleRate);const d=ruido.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1};
 const desdeCero=()=>{if(vol){const v=vol;v.gain.setTargetAtTime(0,ac.currentTime,.12);setTimeout(()=>v.disconnect(),900)}vol=ac.createGain();vol.gain.value=.8;vol.connect(sal);compas=0;fase='navidad';prox=ac.currentTime+.25};
