@@ -358,9 +358,10 @@ const cancion=()=>{if(fase!=='cancion'||!est.abierto)return;if(!suena){fase='nav
 /* iPhone no deja partir la canción sola: se pide un toque y mientras suena la base */
 const pide=()=>{if(fase!=='cancion')return;$('disco').classList.add('espera');aBase()};
 const estado=e=>{if(e.data===3)carga=true;
+ if(e.data===-1&&carga)setTimeout(pide,900);
  if(e.data===1){fase='sonando';$('disco').classList.remove('espera');suena=true;$('musica').setAttribute('aria-pressed',true);if(vol){vol.gain.setTargetAtTime(0,ac.currentTime,.25);setTimeout(()=>{if(fase==='sonando')ac.suspend().catch(()=>{})},1200)}clearTimeout(guarda);guarda=setTimeout(guardar,8000)}
  else if(e.data===2){suena=false;$('musica').setAttribute('aria-pressed',false)}};
-window.onYouTubeIframeAPIReady=()=>{const p=new YT.Player('yt',{width:'100%',height:'100%',videoId:'ZV5AOKw0gBI',playerVars:{playsinline:1,rel:0,loop:1,playlist:'ZV5AOKw0gBI'},
+window.onYouTubeIframeAPIReady=()=>{const p=new YT.Player('yt',{width:'100%',height:'100%',videoId:'IR-RN3_1dgo',playerVars:{playsinline:1,rel:0,loop:1,playlist:'IR-RN3_1dgo'},
  events:{onReady:()=>{yt=p},onStateChange:estado,onAutoplayBlocked:pide,onError:()=>{yt=null;guardar();$('sitio').style.display='none';if(ac&&(fase==='cancion'||fase==='sonando')){ac.resume().catch(()=>{});desdeCero();compas=12;aBase()}}}})};
 {const k=document.createElement('script');k.src='https://www.youtube.com/iframe_api';k.onerror=()=>{$('sitio').style.display='none'};document.head.append(k)}
 const mesa=c=>{ac=c;sal=ac.createDynamicsCompressor();sal.threshold.value=-14;sal.ratio.value=4;sal.connect(ac.destination);
