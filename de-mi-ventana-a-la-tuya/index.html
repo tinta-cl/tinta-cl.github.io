@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un regalo para ti</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Ábrelo tranquila y con volumen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tinta-cl.github.io/de-mi-ventana-a-la-tuya/">
+<meta property="og:image" content="https://tinta-cl.github.io/de-mi-ventana-a-la-tuya/regalo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0636">
+<meta property="og:title" content="Un regalo para ti">
+<meta property="og:description" content="Ábrelo tranquila y con volumen.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@400;600&family=Sansita+Swashed:wght@600;700&display=swap">
+<style>
+/* Idea: una noche de neón, dos casitas lejos y una guirnalda que las une. */
+:root{color-scheme:dark;--vino:#0a0636;--mora:#1d12a0;--rojo:#d3127a;--rosa:#8b4dff;--nieve:#e9ecff;--luz:#ffe27a;--pino:#12a39a;--tinta:#170b55}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--vino)}
+body{color:var(--nieve);font:17px/1.65 "Playpen Sans","Segoe Print",system-ui,sans-serif;overflow-x:clip}
+body.cerrado{overflow:hidden;height:100svh}
+h1,h2{font-family:"Sansita Swashed","Playpen Sans",Georgia,serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,8vw,46px)}
+p{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid var(--luz);outline-offset:4px}
+.banda{position:relative;padding:clamp(56px,10vw,96px) max(20px,5vw);text-align:center}
+.pill{min-height:48px;padding:10px 24px;border-radius:99px;background:var(--nieve);color:var(--tinta);font-weight:600}
+#cielo{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.viaja{display:none}}
+</style>
+</head>
+<body class="cerrado">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="gCielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0636"/><stop offset=".55" stop-color="#2a17c4"/><stop offset="1" stop-color="#b83be0"/></linearGradient>
+<linearGradient id="gFinal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c0b5c"/><stop offset="1" stop-color="#0a0636"/></linearGradient>
+<linearGradient id="gAur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6ffbe6" stop-opacity="0"/><stop offset=".75" stop-color="#6ffbe6" stop-opacity=".4"/><stop offset="1" stop-color="#6ffbe6" stop-opacity="0"/></linearGradient>
+<radialGradient id="gHalo"><stop offset="0" stop-color="#eafffb" stop-opacity=".55"/><stop offset="1" stop-color="#eafffb" stop-opacity="0"/></radialGradient>
+<radialGradient id="gLuz"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#ffe27a" stop-opacity=".75"/><stop offset="1" stop-color="#ffe27a" stop-opacity="0"/></radialGradient>
+<symbol id="pino" viewBox="0 0 60 100"><rect x="26" y="84" width="8" height="16" fill="#140b50"/><path d="M30 2C26 18 16 30 10 34c4 2 8 1 10 0C16 46 8 54 4 58c5 2 10 1 13-1C13 70 6 80 1 86c18 5 40 5 58 0-5-6-12-16-16-29 3 2 8 3 13 1-4-4-12-12-16-24 2 1 6 2 10 0C44 30 34 18 30 2z" fill="#14b3a4"/><path d="M30 2c4 16 14 28 20 32-4 2-8 1-10 0 4 12 12 20 16 24-5 2-10 1-13-1 4 13 11 23 16 29-9 2.500-19 3.700-29 3.700z" fill="#0b7486"/></symbol>
+<symbol id="casa" viewBox="0 0 100 100"><rect x="70" y="14" width="11" height="26" fill="#1c0b5c"/><rect x="68" y="10" width="15" height="7" rx="3.500" fill="#e9ecff"/><path d="M16 46h68v50H16z" fill="#ff4fa3"/><path d="M60 46h24v50H60z" fill="#c92482"/><path d="M50 14 8 52h84z" fill="#1d12a0"/><path d="M50 8 3 50c-1 6 6 8 10 4 4 5 10 4 13-1 4 5 10 4 13-1 4 5 10 5 13 0 4 5 10 5 13 0 4 5 10 5 12 1 4 5 10 4 12 0 5 3 9 1 8-3z" fill="#e9ecff"/><rect x="23" y="62" width="30" height="25" rx="3" fill="#ffe27a"/><circle cx="38" cy="72" r="5" fill="#1c0b5c"/><path d="M28 87c1-7 5-9 10-9s9 2 10 9z" fill="#1c0b5c"/><rect x="21" y="86" width="34" height="4" rx="2" fill="#e9ecff"/><path d="M65 96V72a6.500 6.500 0 0 1 13 0v24z" fill="#1c0b5c"/><circle cx="75" cy="83" r="1.300" fill="#ffe27a"/></symbol>
+<symbol id="corazon" viewBox="0 0 100 90"><path d="M50 86C20 62 4 46 4 27 4 13 14 4 27 4c10 0 18 5 23 14C55 9 63 4 73 4c13 0 23 9 23 23 0 19-16 35-46 59z"/></symbol>
+</defs>
+</svg>
+
+<!-- Portada: el regalo -->
+<style>
+#portada{position:fixed;inset:0;z-index:20;overflow:hidden;background:var(--vino);transition:opacity .9s;text-align:center}
+#portada>svg{position:absolute;inset:0;width:100%;height:100%}
+#portada .txt{position:relative;padding:max(9svh,40px) 24px 0}
+#portada h1{font-size:clamp(38px,10.500vw,56px)}
+#portada p{margin-top:12px;font-size:18px}
+#regalo{position:absolute;left:50%;bottom:9svh;width:min(68vw,40svh,320px);margin-left:calc(min(68vw,40svh,320px)/-2);z-index:2;animation:salta 2.600s ease-in-out infinite;transform-origin:50% 100%}
+#regalo svg{display:block;width:100%;overflow:visible}
+.tapa{transition:transform 1s cubic-bezier(.2,.8,.3,1),opacity .5s .5s;transform-box:fill-box;transform-origin:20% 100%}
+.brillo{opacity:0;transform:scale(.2);transform-box:fill-box;transform-origin:50% 50%;transition:transform 1.200s cubic-bezier(.3,.7,.2,1),opacity .4s}
+#portada.abre #regalo{animation:none}
+#portada.abre .tapa{transform:translate(-36px,-230px) rotate(-32deg);opacity:0}
+#portada.abre .brillo{opacity:1;transform:scale(3.600)}
+#portada.sale{opacity:0;pointer-events:none}
+@keyframes salta{0%,62%,100%{transform:none}70%{transform:scale(1.050,.94)}78%{transform:translateY(-16px) scale(.98,1.030) rotate(-2deg)}86%{transform:scale(1.030,.97) rotate(1deg)}92%{transform:none}}
+</style>
+<section id="portada" aria-label="Un regalo para ti">
+<svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<rect width="1200" height="800" fill="url(#gCielo)"/>
+<path d="M0 210C160 120 300 300 470 250s260-150 420-80 210 90 310 10v220c-120 90-220 20-330-20s-250 50-400 100S140 400 0 440z" fill="url(#gAur)"/>
+<path d="M0 560C160 500 300 520 440 560s300 10 420-20 230-20 340 20v240H0z" fill="#4a22c9"/>
+<use href="#pino" x="400" y="440" width="90" height="150"/><use href="#pino" x="452" y="478" width="66" height="110"/>
+<use href="#pino" x="716" y="446" width="86" height="144"/><use href="#pino" x="676" y="490" width="60" height="100"/>
+<use href="#pino" x="120" y="400" width="120" height="200"/><use href="#pino" x="250" y="450" width="84" height="140"/><use href="#pino" x="930" y="400" width="120" height="200"/><use href="#pino" x="1060" y="440" width="90" height="150"/>
+<path d="M0 620c200-60 380-44 600-30s420 10 600-24v234H0z" fill="#a9a6ff"/>
+<path d="M0 690c220-50 420-40 620-20s400 10 580-20v150H0z" fill="#e9ecff"/>
+</svg>
+<div class="txt"><h1>Tengo algo para ti</h1><p>Toca el regalo y sube el volumen.</p></div>
+<button id="regalo" aria-label="Abrir el regalo">
+<svg viewBox="0 0 240 262" aria-hidden="true">
+<ellipse cx="132" cy="246" rx="112" ry="13" fill="#a9a6ff"/>
+<path d="M32 112h176v122a10 10 0 0 1-10 10H42a10 10 0 0 1-10-10z" fill="#ff2f92"/>
+<path d="M154 112h54v122a10 10 0 0 1-10 10h-44z" fill="#c4127a"/>
+<path d="M104 112h32v132h-32z" fill="#d6fff7"/><path d="M126 112h10v132h-10z" fill="#8fe9dc"/>
+<path d="M32 112h176v14H32z" fill="#7a0a55" opacity=".5"/>
+<circle class="brillo" cx="120" cy="112" r="70" fill="url(#gLuz)"/>
+<g class="tapa">
+<rect x="20" y="82" width="200" height="38" rx="8" fill="#ff5cab"/><path d="M154 82h58a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8h-58z" fill="#d91d86"/>
+<rect x="102" y="82" width="36" height="38" fill="#d6fff7"/><rect x="127" y="82" width="11" height="38" fill="#8fe9dc"/>
+<path d="M118 80C92 84 50 78 50 48c0-22 24-30 42-14 14 12 22 30 26 46z" fill="#d6fff7"/><path d="M112 74C98 74 68 70 68 50c0-10 12-12 21-4 11 9 18 18 23 28z" fill="#5fd1c4"/>
+<path d="M122 80c26 4 68-2 68-32 0-22-24-30-42-14-14 12-22 30-26 46z" fill="#c4fbf0"/><path d="M128 74c14 0 44-4 44-24 0-10-12-12-21-4-11 9-18 18-23 28z" fill="#45b9ae"/>
+<rect x="105" y="62" width="30" height="24" rx="9" fill="#d6fff7"/><path d="M122 62h4a9 9 0 0 1 9 9v6a9 9 0 0 1-9 9h-4z" fill="#8fe9dc"/>
+</g>
+</svg>
+</button>
+</section>
+
+<main id="dentro" inert>
+
+<!-- Dos casas y una guirnalda -->
+<style>
+#lejos{position:relative;height:100svh;min-height:560px;overflow:hidden;text-align:center}
+#lejos>svg{position:absolute;inset:0;width:100%;height:100%}
+#lejos .txt{position:relative;padding:max(15svh,84px) 24px 0}
+#lejos h1{font-size:clamp(46px,13.500vw,84px);outline:0}
+#lejos p{margin:14px auto 0;font-size:19px;max-width:24em}
+#baja{position:absolute;left:0;right:0;bottom:22px;color:var(--tinta);font-weight:600}
+#baja svg{display:block;margin:2px auto 0;animation:cae 1.800s ease-in-out infinite}
+@keyframes cae{50%{transform:translateY(6px)}}
+.foco{animation:titila 2.400s ease-in-out infinite}
+@keyframes titila{50%{opacity:.35}}
+#musica{position:fixed;top:14px;right:14px;z-index:15;width:46px;height:46px;border-radius:50%;background:var(--mora);display:grid;place-items:center}
+#musica i{display:flex;gap:3px;align-items:flex-end;height:14px}
+#musica b{width:3px;height:14px;border-radius:2px;background:var(--luz);transform-origin:bottom;animation:barra 1s ease-in-out infinite}
+#musica b:nth-child(2){animation-delay:-.4s}#musica b:nth-child(3){animation-delay:-.7s}
+#musica[aria-pressed=false] b{animation:none;transform:scaleY(.25)}
+@keyframes barra{50%{transform:scaleY(.35)}}
+</style>
+<button id="musica" aria-label="Música" aria-pressed="true"><i aria-hidden="true"><b></b><b></b><b></b></i></button>
+<section id="lejos">
+<svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Dos casitas lejos una de la otra en una noche nevada, unidas por una guirnalda de luces">
+<rect width="1200" height="800" fill="url(#gCielo)"/>
+<path d="M0 210C160 120 300 300 470 250s260-150 420-80 210 90 310 10v220c-120 90-220 20-330-20s-250 50-400 100S140 400 0 440z" fill="url(#gAur)"/>
+<g id="estrellas" fill="#eafffb"></g>
+<circle cx="492" cy="78" r="86" fill="url(#gHalo)"/><circle cx="492" cy="78" r="32" fill="#eafffb"/><path d="M492 46a32 32 0 0 1 0 64 40 40 0 0 0 0-64z" fill="#b5e6f5"/><circle cx="480" cy="70" r="5" fill="#b5e6f5"/><circle cx="488" cy="90" r="3.500" fill="#b5e6f5"/>
+<path d="M0 560c150-70 260-60 380-20s180 60 260 40 170-90 300-70 190 50 260 40v250H0z" fill="#4a22c9"/>
+<use href="#pino" x="60" y="440" width="96" height="160"/><use href="#pino" x="150" y="470" width="72" height="120"/><use href="#pino" x="300" y="450" width="90" height="150"/>
+<use href="#pino" x="820" y="440" width="96" height="160"/><use href="#pino" x="920" y="410" width="110" height="184"/><use href="#pino" x="1060" y="460" width="78" height="130"/>
+<path d="M0 640c140-60 300-70 440-56 90 9 110 60 165 60s80-54 165-60c150-10 300 0 430 40v176H0z" fill="#a9a6ff"/>
+<use href="#casa" x="424" y="498" width="92" height="92"/><use href="#casa" x="686" y="498" width="92" height="92"/>
+<path d="M500 540Q602 650 704 540" fill="none" stroke="#1c0b5c" stroke-width="2"/>
+<g id="focos"></g>
+<g class="viaja" fill="#ff2f92"><use href="#corazon" x="-9" y="-22" width="18" height="16"/><animateMotion dur="5s" repeatCount="indefinite" path="M500 540Q602 650 704 540"/></g>
+<path d="M0 730c200-50 390-46 600-24s420 16 600-22v116H0z" fill="#e9ecff"/>
+</svg>
+<div class="txt"><h1 tabindex="-1" id="titulo">Te extraño mucho</h1><p>Aunque ya no estemos juntos, esta noche te mando una lucecita desde mi ventana hasta la tuya.</p></div>
+<span class="vuelo i"><span class="angel a" data-a="0"></span></span><span class="vuelo d"><span class="angel b" data-a="1"></span></span>
+<div id="baja">Baja, hay más<svg width="26" height="16" viewBox="0 0 26 16" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 3 9 9 9-9"/></svg></div>
+</section>
+
+<!-- Carta -->
+<style>
+#carta{background:var(--nieve);color:var(--tinta);padding-top:36px;padding-bottom:clamp(110px,18vw,170px)}
+#carta div{max-width:33em;margin:auto;text-align:left;display:grid;gap:1.100em}
+#carta .g{font-family:"Sansita Swashed",Georgia,serif;font-weight:600;font-size:clamp(25px,6.500vw,32px);line-height:1.250;color:var(--rojo)}
+#carta #sitio{display:block;width:100%;height:246px}
+#carta #disco{display:block;position:relative;z-index:31;width:min(100%,340px);height:226px;margin:0 auto;border:3px solid #ff5cab;border-radius:20px;overflow:hidden;background:var(--vino);box-shadow:0 0 0 6px #ff2f9233,0 10px 34px #ff2f9255}
+#disco iframe,#yt{display:block;width:100%;height:100%;border:0}
+#carta #disco.sale{position:fixed;left:0;right:0;bottom:18px;width:min(86vw,300px);animation:sube .7s cubic-bezier(.2,.9,.3,1.200)}
+@keyframes sube{from{transform:translateY(130%)}}
+</style>
+<section class="banda" id="carta"><div>
+<div id="sitio"><div id="disco"><div id="yt"></div></div></div>
+<p>Hola:</p>
+<p>Sé que las cosas entre nosotros cambiaron, y lo respeto. Pero no quería que pasara esta Navidad sin ser honesto contigo.</p>
+<p class="g">Me haces falta.</p>
+<p>Te extraño a cada rato. Cuando me pasa algo bueno y la primera a la que se lo quiero contar eres tú. Cuando suena una canción y me quedo pensando. Cuando se acaba el día y falta tu voz.</p>
+<p>He pensado harto en nosotros. En lo lindo, y también en lo que pude haber hecho mejor.</p>
+<p>Me encantaría que volviéramos a conversar, con calma y sin apuro. Un café, una llamada, lo que te acomode.</p>
+<p>Y si no es el momento, está bien. No tienes que contestarme nada. Solo quería que lo supieras, y que esta noche te sientas querida.</p>
+</div></section>
+
+<!-- Angelitos -->
+<style>
+.ola{display:block;width:100%;height:clamp(40px,8vw,90px);position:absolute;left:0;bottom:100%;margin-bottom:-1px}
+.angel{display:block;animation:flota 4s ease-in-out infinite}
+.angel svg{display:block;width:100%;overflow:visible}
+.angel.b{animation-delay:-2s}
+.ala{transform-box:fill-box;transform-origin:100% 62%;animation:aletea .9s ease-in-out infinite}
+.aro{animation:aro 2.400s ease-in-out infinite}
+.ojo{transform-box:fill-box;transform-origin:50% 50%;animation:pestanea 4.200s infinite}
+.b .ojo{animation-delay:-1.700s}
+.regalito{transform-box:fill-box;transform-origin:50% 60%;animation:pulso 1.400s ease-in-out infinite}
+@keyframes flota{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+@keyframes aletea{0%,100%{transform:rotate(10deg) scaleX(1)}50%{transform:rotate(-14deg) scaleX(.82)}}
+@keyframes aro{50%{transform:translateY(-4px)}}
+@keyframes pestanea{0%,93%,100%{transform:none}96%{transform:scaleY(.1)}}
+@keyframes pulso{50%{transform:scale(1.160)}}
+@keyframes brinca{40%{transform:translateY(-34px) rotate(8deg) scale(1.060)}70%{transform:translateY(0) scale(1.040,.94)}}
+#angelitos{background:var(--vino);padding-top:14px}
+#angelitos p{margin:10px auto 0;max-width:25em}
+#nubes{position:relative;width:min(100%,440px);margin:34px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:4%;padding:0 3% 17%}
+#nubes button{position:relative;z-index:1;border-radius:30px}
+#nubes button.salta{animation:brinca .7s ease-out}
+#nubes>svg{position:absolute;left:0;bottom:0;width:100%;overflow:visible}
+.vuelo{position:absolute;bottom:40%;width:min(84px,11svh);animation:paseo 9s ease-in-out infinite alternate}
+.vuelo.i{left:calc(50% - min(45vw,300px))}.vuelo.d{right:calc(50% - min(45vw,300px));animation-direction:alternate-reverse}
+@keyframes paseo{from{transform:translate(0,8px)}to{transform:translate(26px,-12px)}}
+@media(max-height:620px){.vuelo{display:none}}
+.par{display:flex;justify-content:center;gap:28px}.par .angel{width:96px}
+</style>
+<section class="banda" id="angelitos">
+<svg class="ola" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C200 0 420 10 640 44s400 30 560-14v60H0z" fill="#0a0636"/></svg>
+<h2>Te mando dos angelitos</h2>
+<p>Para que te cuiden esta noche. Tócalos, son cariñosos.</p>
+<div id="nubes">
+<button id="ang0" aria-label="Angelito con una estrella"><span class="angel a" data-a="0"></span></button>
+<button id="ang1" aria-label="Angelito con un corazón"><span class="angel b" data-a="1"></span></button>
+<svg viewBox="0 0 440 96" aria-hidden="true"><path d="M18 84c-22-4-20-34 4-36 2-24 38-32 52-12 14-20 52-16 58 8 20-10 40 2 42 20 18 0 22 18 8 22z" fill="#a9a6ff"/><path d="M18 88c-18-4-16-26 6-27 4-18 34-22 46-6 14-14 44-10 50 8 18-6 34 2 36 14 14 0 16 12 4 14z" fill="#e9ecff"/><path d="M262 84c-22-4-20-34 4-36 2-24 38-32 52-12 14-20 52-16 58 8 20-10 40 2 42 20 18 0 22 18 8 22z" fill="#a9a6ff"/><path d="M262 88c-18-4-16-26 6-27 4-18 34-22 46-6 14-14 44-10 50 8 18-6 34 2 36 14 14 0 16 12 4 14z" fill="#e9ecff"/></svg>
+</div>
+</section>
+
+<!-- Arbolito -->
+<style>
+#arbol{background:var(--mora)}
+#arbol .sub{margin:10px auto 0;max-width:26em}
+#pinote{position:relative;width:min(88vw,calc(56svh*.79),400px);aspect-ratio:340/430;margin:18px auto 0}
+#pinote>svg{width:100%;height:100%;display:block;overflow:visible}
+#pinote button{position:absolute;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;display:grid;place-items:center}
+.bola{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 9%,transparent 10%),radial-gradient(circle at 35% 30%,var(--c1),var(--c2) 75%);position:relative;animation:mece 3s ease-in-out infinite;transform-origin:50% -6px;transition:box-shadow .4s}
+.bola::before{content:"";position:absolute;left:12px;top:-6px;width:10px;height:8px;border-radius:3px 3px 0 0;background:var(--luz)}
+@keyframes mece{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.vista .bola{box-shadow:0 0 0 4px #ffe27a66,0 0 22px 6px #ffe27a}
+#estrella svg{width:58px;height:58px;overflow:visible;fill:#7d78e6;transition:fill .6s,transform .6s}
+#estrella.lista svg{fill:var(--luz);transform:scale(1.250) rotate(72deg)}
+#mensaje{width:min(100%,430px);min-height:138px;margin:20px auto 0;padding:20px 22px;border-radius:18px;background:var(--nieve);color:var(--tinta);display:grid;align-content:center;gap:4px}
+#mensaje strong{font-family:"Sansita Swashed",Georgia,serif;font-size:24px;line-height:1.200;color:var(--rojo)}
+#cuenta{margin-top:12px;font-size:15px}
+</style>
+<section class="banda" id="arbol">
+<h2>Un arbolito para ti</h2>
+<p class="sub">Cada esfera guarda algo. Tócalas todas y se prende la estrella.</p>
+<div id="pinote">
+<svg viewBox="0 0 340 430" aria-hidden="true">
+<ellipse cx="170" cy="418" rx="168" ry="16" fill="#140b7a"/>
+<rect x="154" y="396" width="32" height="28" fill="#0a0636"/>
+<path d="M170 46C160 90 134 122 108 140c12 6 22 4 32 0-14 42-40 70-64 88 14 6 26 4 38-1-16 41-44 69-70 85 16 8 30 5 42-1-16 35-44 65-72 83 96 26 216 26 312 0-28-18-56-48-72-83 12 6 26 9 42 1-26-16-54-44-70-85 12 5 24 7 38 1-24-18-50-46-64-88 10 4 20 6 32 0-26-18-52-50-62-94z" fill="#14b3a4"/>
+<path d="M170 46c10 44 36 76 62 94-12 6-22 4-32 0 14 42 40 70 64 88-14 6-26 4-38-1 16 41 44 69 70 85-16 8-30 5-42-1 16 35 44 65 72 83-50 13-104 19.500-156 19.500C190 300 186 160 170 46z" fill="#0b7486"/>
+<g fill="none" stroke="#ffe27a" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 13"><path d="M118 142q58 32 104-8"/><path d="M88 229q86 46 162-8"/><path d="M58 314q118 58 224-10"/></g>
+</svg>
+</div>
+<div id="mensaje" aria-live="polite"><strong>Elige una esfera</strong><span>La que más te llame.</span></div>
+<p id="cuenta">0 de 7 abiertas</p>
+</section>
+
+<!-- Abrazo -->
+<style>
+#abrazo{background:var(--rojo);user-select:none;-webkit-user-select:none}
+#abrazo p{margin:10px auto 0;max-width:26em;min-height:3.300em}
+#cora{position:relative;width:min(56vw,230px);aspect-ratio:100/90;margin:26px auto 6px;display:block;touch-action:none;-webkit-touch-callout:none;transform:scale(calc(1 + var(--p,0)*.22))}
+#cora svg{position:absolute;inset:0;width:100%;height:100%}
+#cora .f{fill:#8c0a52}#cora .l{fill:var(--nieve);clip-path:inset(calc((1 - var(--p,0))*100%) 0 0 0)}
+#cora.late{animation:late 1s ease-in-out infinite}
+@keyframes late{0%,100%{transform:scale(1.120)}18%{transform:scale(1.240)}34%{transform:scale(1.140)}50%{transform:scale(1.220)}}
+</style>
+<section class="banda" id="abrazo">
+<h2>Un abrazo a distancia</h2>
+<p id="abtxt" aria-live="polite">Si quieres uno, pon el dedo en el corazón y no lo sueltes.</p>
+<button id="cora" aria-label="Mantén apretado para recibir un abrazo"><svg class="f" aria-hidden="true"><use href="#corazon"/></svg><svg class="l" aria-hidden="true"><use href="#corazon"/></svg></button>
+</section>
+
+<!-- Final -->
+<style>
+#final{min-height:100svh;display:grid;align-content:center;justify-items:center;gap:20px;overflow:hidden;background:linear-gradient(#0a0636,#2a17c4 62%,#b83be0);padding-top:120px;padding-bottom:210px;touch-action:manipulation}
+#final h2{font-size:clamp(42px,12vw,76px);max-width:11em}
+#final p{max-width:27em}
+#final .firma{font-family:"Sansita Swashed",Georgia,serif;font-size:27px;line-height:1.300}
+#final .nieve{position:absolute;left:0;bottom:0;width:100%;height:170px}
+#final .bot{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;position:relative}
+#final .otro{background:var(--mora);color:var(--nieve)}
+</style>
+<section class="banda" id="final">
+<svg class="nieve" viewBox="0 0 1200 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#pino" x="430" y="14" width="66" height="110"/><use href="#pino" x="480" y="40" width="50" height="84"/><use href="#pino" x="700" y="20" width="62" height="104"/><use href="#pino" x="240" y="0" width="78" height="130"/><use href="#pino" x="900" y="0" width="78" height="130"/><path d="M0 120c200-40 400-30 600-10s420 10 600-20v80H0z" fill="#e9ecff"/></svg>
+<div class="par"><span class="angel a" data-a="0"></span><span class="angel b" data-a="1"></span></div>
+<h2>Que tengas una hermosa Navidad</h2>
+<p>Que no te falte cariño, ni comida rica, ni motivos para sonreír. Y que el 2027 te traiga todo eso que has pedido en silencio.</p>
+<p>Si te dan ganas de conversar, aquí estoy.</p>
+<p class="firma">Con todo mi cariño,<br>Braulio</p>
+<div class="bot"><button class="pill" id="lanza">Lanzar estrellitas</button><button class="pill otro" id="denuevo">Abrir de nuevo</button></div>
+</section>
+</main>
+
+<canvas id="cielo" aria-hidden="true"></canvas>
+
+<script>
+{
+const $=i=>document.getElementById(i), quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const est={abierto:false,vistas:[]};
+
+/* Luces y estrellas de la escena */
+const col=['#ffe27a','#6ffbe6','#e9ecff','#ff2f92'];
+$('focos').innerHTML=Array.from({length:13},(_,i)=>{const t=(i+1)/14,u=1-t,x=u*u*500+2*u*t*602+t*t*704,y=u*u*540+2*u*t*650+t*t*540;
+ return `<circle cx="${x}" cy="${y+5}" r="11" fill="${col[i%4]}" opacity=".25"/><circle class="foco" cx="${x}" cy="${y+5}" r="4.600" fill="${col[i%4]}" style="animation-delay:${i*.18}s"/>`}).join('');
+$('estrellas').innerHTML=Array.from({length:70},(_,i)=>i%6===0?`<path class="foco" style="animation-delay:${i*.13}s" fill="${col[(i/6)%4]}" transform="translate(${(i*197)%1200} ${(i*83)%430})" d="M0-9Q1.500-1.500 9 0 1.500 1.500 0 9-1.500 1.500-9 0-1.500-1.500 0-9z"/>`:`<circle cx="${(i*197)%1200}" cy="${(i*83)%380}" r="${1+(i%3)*.6}" opacity="${.4+(i%4)*.15}"/>`).join('');
+
+/* Angelitos: dibujo propio, el mismo en todos los lugares */
+const ropa=[{piel:'#f3c49c',pelo:'#4b2a1e',t:'#6ffbe6',o:'#2fc7b8',buf:'#ff5cab',bo:'#d91d86'},{piel:'#e6ae83',pelo:'#a4552b',t:'#d7c2ff',o:'#a07cf0',buf:'#ffe27a',bo:'#e9ad4c'}];
+const rizos=[[66,60,11],[70,46,14],[84,36,15],[101,33,15],[118,38,15],[131,49,13],[135,62,10]];
+const ala='<g class="ala"><path d="M84 122C66 84 32 70 8 80c2 13 9 20 18 23-7 2-11 6-13 11 9 8 18 9 27 7-4 4-5 9-4 13 18 4 38 2 48-12z" fill="#ffffff"/><path d="M84 122C64 104 44 98 26 103c8 2 14 2 22 1-6 4-8 10-8 17 12-3 20-5 26-5-4 5-10 10-14 19 14 0 25-4 32-13z" fill="#c3c6ff"/></g>';
+const angel=i=>{const c=ropa[i];return `<svg viewBox="0 0 200 192" aria-hidden="true">${ala}<g transform="translate(200 0) scale(-1 1)">${ala}</g>
+<ellipse cx="86" cy="180" rx="10" ry="7" fill="${c.piel}"/><ellipse cx="114" cy="180" rx="10" ry="7" fill="${c.piel}"/>
+<path d="M100 104c-24 0-32 30-40 62 11 9 26 12 40 12s29-3 40-12c-8-32-16-62-40-62z" fill="${c.t}"/><path d="M100 104c24 0 32 30 40 62-9 7-20 10-31 11 8-24 6-54-9-73z" fill="${c.o}"/>
+<g class="regalito">${i?'<use href="#corazon" x="80" y="128" width="40" height="36" fill="#ff2f92"/>':'<path d="M100 124l6.500 13.500 14.500 2-10.500 10.500 2.500 15-13-7-13 7 2.500-15L79 139.500l14.500-2z" fill="#ffe27a"/>'}</g>
+<path d="M74 124c0 14 5 24 13 28M126 124c0 14-5 24-13 28" fill="none" stroke="${c.o}" stroke-width="13" stroke-linecap="round"/><circle cx="87" cy="153" r="7" fill="${c.piel}"/><circle cx="113" cy="153" r="7" fill="${c.piel}"/>
+<circle cx="62" cy="76" r="7" fill="${c.piel}"/><circle cx="138" cy="76" r="7" fill="${c.piel}"/><circle cx="100" cy="72" r="38" fill="${c.piel}"/>
+<path d="M72 106c16 10 40 10 56 0l3 9c-17 12-45 12-62 0z" fill="${c.buf}"/><path d="M118 114l14 22-13 5-9-22z" fill="${c.bo}"/>
+${i?`<circle cx="66" cy="38" r="14" fill="${c.pelo}"/><circle cx="134" cy="38" r="14" fill="${c.pelo}"/><path d="M60 76C54 42 76 29 100 29s46 13 40 47c-5-13-13-20-24-24-8 6-30 9-40 6-8 4-13 10-16 18z" fill="${c.pelo}"/>`:rizos.map(([x,y,q])=>`<circle cx="${x}" cy="${y}" r="${q}" fill="${c.pelo}"/>`).join('')}
+<g fill="#2a1240"><ellipse class="ojo" cx="86" cy="78" rx="4.500" ry="6"/><ellipse class="ojo" cx="114" cy="78" rx="4.500" ry="6"/></g><path d="M93 89q7 7 14 0" fill="none" stroke="#2a1240" stroke-width="3" stroke-linecap="round"/><g fill="#ff7dba" opacity=".55"><circle cx="75" cy="88" r="6.500"/><circle cx="125" cy="88" r="6.500"/></g>
+<g class="aro" fill="none" stroke="#ffe27a"><ellipse cx="100" cy="12" rx="25" ry="7" stroke-width="11" opacity=".25"/><ellipse cx="100" cy="12" rx="25" ry="7" stroke-width="4.500"/></g></svg>`};
+document.querySelectorAll('.angel').forEach(e=>{e.innerHTML=angel(+e.dataset.a)});
+
+/* Nieve, corazones y estrellitas */
+const cv=$('cielo'),cx=cv.getContext('2d');let W=0,H=0,copos=[],chispas=[];
+const mide=()=>{const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+ copos=Array.from({length:Math.min(80,Math.round(W/7))},()=>({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*2.6,v:.3+Math.random()*.8,f:Math.random()*6}))};
+const cora=(x,y,s)=>{cx.beginPath();cx.moveTo(x,y+s*.9);cx.bezierCurveTo(x-s*1.5,y-s*.1,x-s*.8,y-s*1.1,x,y-s*.35);cx.bezierCurveTo(x+s*.8,y-s*1.1,x+s*1.5,y-s*.1,x,y+s*.9);cx.fill()};
+const stella=(x,y,s)=>{cx.beginPath();for(let i=0;i<10;i++){const r=i%2?s*.45:s,a=i*Math.PI/5-Math.PI/2;cx.lineTo(x+r*Math.cos(a),y+r*Math.sin(a))}cx.fill()};
+const estalla=(x,y,n,tipo)=>{if(quieto)n=Math.min(n,8);for(let i=0;i<n;i++){const a=Math.random()*6.283,v=2+Math.random()*6;
+ chispas.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-2.5,s:5+Math.random()*8,c:col[i%4],t:1,k:tipo||(i%2?'c':'e')})}};
+let ant=0;
+const pinta=t=>{const dt=Math.min((t-ant)/16.7||1,3);ant=t;cx.clearRect(0,0,W,H);
+ const hoja=est.abierto?$('carta').getBoundingClientRect():{top:0,bottom:0};cx.fillStyle='#ffffff';cx.globalAlpha=.8;
+ for(const c of copos){if(!quieto){c.y+=c.v*dt;c.x+=Math.sin(t/1400+c.f)*.35*dt;if(c.y>H+5){c.y=-5;c.x=Math.random()*W}}if(c.y>hoja.top&&c.y<hoja.bottom)continue;cx.beginPath();cx.arc(c.x,c.y,c.r,0,6.283);cx.fill()}
+ for(const p of chispas){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=.12*dt;p.vx*=.985;p.t-=.011*dt;cx.globalAlpha=Math.max(p.t,0);cx.fillStyle=p.c;(p.k==='c'?cora:stella)(p.x,p.y,p.s)}
+ chispas=chispas.filter(p=>p.t>0);cx.globalAlpha=1;requestAnimationFrame(pinta)};
+mide();addEventListener('resize',()=>{if(innerWidth!==W||Math.abs(innerHeight-H)>120)mide()});requestAnimationFrame(pinta);
+const centro=e=>{const r=e.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]};
+const vibra=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
+
+/* Música de fondo: primero «Noche de paz» (F. X. Gruber, 1818) en cajita musical y después una base urbana lenta, original de esta página */
+const N={C:60,D:62,E:64,F:65,G:67,A:69,B:71,c:72,d:74,e:76,f:77};
+const mel=['G1.5 A.5 G1','E3','G1.5 A.5 G1','E3','d2 d1','B3','c2 c1','G3','A2 A1','c1.5 B.5 A1','G1.5 A.5 G1','E3'];
+const aco='CCCCGGCCFFCC',bajo={C:[48,55,64],G:[43,55,62],F:[41,53,60]};
+/* Base urbana: un acorde por compás y una frase de campanitas cada cuatro (paso de semicorchea, nota) */
+const noche=[{b:36,p:[60,63,67,74]},{b:32,p:[60,63,67,72]},{b:41,p:[60,65,68,75]},{b:43,p:[58,62,65,74]}];
+const frase=[[[0,79],[6,75],[10,74]],[[2,72],[6,75],[12,79]],[[0,80],[6,79],[10,75]],[[3,74],[8,70],[11,74]]];
+let ac=null,sal=null,vol=null,ruido=null,compas=0,prox=0,suena=true;
+const env=(n,t,g,a,d)=>{n.gain.setValueAtTime(0,t);n.gain.linearRampToValueAtTime(g,t+a);n.gain.exponentialRampToValueAtTime(.0001,t+a+d)};
+const toca=(m,t,g,d)=>{const f=440*2**((m-69)/12);for(const[k,a]of[[1,1],[2,.35],[4.01,.12]]){const o=ac.createOscillator(),n=ac.createGain();o.frequency.value=f*k;
+ env(n,t,g*a,.008,d/k**.5);o.connect(n).connect(vol);o.start(t);o.stop(t+d+.05)}};
+const bombo=t=>{const o=ac.createOscillator(),n=ac.createGain();o.frequency.setValueAtTime(125,t);o.frequency.exponentialRampToValueAtTime(46,t+.11);env(n,t,.42,.004,.24);o.connect(n).connect(vol);o.start(t);o.stop(t+.3)};
+const golpe=(t,g,d,tipo,f)=>{const o=ac.createBufferSource(),q=ac.createBiquadFilter(),n=ac.createGain();o.buffer=ruido;q.type=tipo;q.frequency.value=f;env(n,t,g,.002,d);o.connect(q).connect(n).connect(vol);o.start(t);o.stop(t+d+.05)};
+const sub=(m,t,d)=>{const o=ac.createOscillator(),n=ac.createGain();o.type='triangle';o.frequency.value=440*2**((m-69)/12);env(n,t,.3,.015,d);o.connect(n).connect(vol);o.start(t);o.stop(t+d+.1)};
+const colchon=(notas,t,d)=>{const q=ac.createBiquadFilter(),n=ac.createGain();q.type='lowpass';q.frequency.setValueAtTime(450,t);q.frequency.linearRampToValueAtTime(950,t+d*.6);q.frequency.linearRampToValueAtTime(450,t+d);
+ n.gain.setValueAtTime(0,t);n.gain.linearRampToValueAtTime(.034,t+.35);n.gain.setValueAtTime(.034,t+d-.25);n.gain.linearRampToValueAtTime(0,t+d+.3);q.connect(n).connect(vol);
+ for(const m of notas)for(const x of[-6,6]){const o=ac.createOscillator();o.type='sawtooth';o.frequency.value=440*2**((m-69)/12);o.detune.value=x;o.connect(q);o.start(t);o.stop(t+d+.35)}};
+const villancico=i=>{const q=.55;let t=prox;for(const n of mel[i].split(' ')){if(!n)continue;const d=+n.slice(1);toca(N[n[0]]+12,t,.17,1.6+d*.5);t+=d*q}
+ bajo[aco[i]].forEach((m,j)=>toca(m+12,prox+j*q,.055,1.5));return 3*q};
+const urbano=i=>{const s=60/90/4,c=noche[i%4],v=prox,lleno=i>1;colchon(c.p,v,16*s);
+ frase[i%4].forEach(([k,m])=>toca(m,v+k*s,(i>>2)%4===3?.05:.1,1.4));
+ if(lleno){for(const k of[0,4,8,12])bombo(v+k*s);for(const k of[3,6,11,14])golpe(v+k*s,.2,.12,'bandpass',1700);for(let k=2;k<16;k+=4)golpe(v+k*s,.045,.05,'highpass',7000)}
+ for(const[k,d]of[[0,.7],[6,.4],[8,.6],[14,.25]])if(lleno||!k)sub(c.b,v+k*s,d);return 16*s};
+let fase='navidad',yt=null,guarda=0;
+const agenda=()=>{if(!ac||ac.state==='suspended')return;if(prox<ac.currentTime)prox=ac.currentTime+.1;
+ while(prox<ac.currentTime+1.2){if(compas<12){prox+=villancico(compas);compas++}
+  else if(fase==='navidad'){fase='cancion';setTimeout(cancion,Math.max(0,(prox-ac.currentTime)*1000-500));return}
+  else if(fase==='base'){prox+=urbano(compas-12);compas++}else return}};
+const aBase=()=>{fase='base';prox=ac.currentTime+.1;agenda()};
+/* Reproductor oficial de YouTube, siempre a la vista cuando parte */
+const seVe=()=>{const q=$('disco').getBoundingClientRect();return q.top>-q.height*.4&&q.bottom<innerHeight+q.height*.4};
+const guardar=()=>{clearTimeout(guarda);$('disco').classList.remove('sale')};
+const cancion=()=>{if(fase!=='cancion'||!est.abierto)return;if(!suena){fase='navidad';return}if(!yt)return aBase();
+ if(!seVe())$('disco').classList.add('sale');yt.setVolume(70);yt.playVideo();
+ setTimeout(()=>{if(fase==='cancion')aBase()},4500);guarda=setTimeout(guardar,26000)};
+const estado=e=>{if(e.data===1){fase='sonando';suena=true;$('musica').setAttribute('aria-pressed',true);if(vol)vol.gain.setTargetAtTime(0,ac.currentTime,.25);clearTimeout(guarda);guarda=setTimeout(guardar,8000)}
+ else if(e.data===2){suena=false;$('musica').setAttribute('aria-pressed',false)}};
+window.onYouTubeIframeAPIReady=()=>{const p=new YT.Player('yt',{width:'100%',height:'100%',videoId:'ZV5AOKw0gBI',playerVars:{playsinline:1,rel:0,loop:1,playlist:'ZV5AOKw0gBI'},
+ events:{onReady:()=>{yt=p},onStateChange:estado,onError:()=>{yt=null;guardar();$('sitio').style.display='none';if(ac&&(fase==='cancion'||fase==='sonando')){desdeCero();compas=12;aBase()}}}})};
+{const k=document.createElement('script');k.src='https://www.youtube.com/iframe_api';k.onerror=()=>{$('sitio').style.display='none'};document.head.append(k)}
+const mesa=c=>{ac=c;sal=ac.createDynamicsCompressor();sal.threshold.value=-14;sal.ratio.value=4;sal.connect(ac.destination);
+ ruido=ac.createBuffer(1,ac.sampleRate*.4,ac.sampleRate);const d=ruido.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1};
+const desdeCero=()=>{if(vol){const v=vol;v.gain.setTargetAtTime(0,ac.currentTime,.12);setTimeout(()=>v.disconnect(),900)}vol=ac.createGain();vol.gain.value=.8;vol.connect(sal);compas=0;fase='navidad';prox=ac.currentTime+.25};
+const musica=nueva=>{try{if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;mesa(new A());desdeCero();setInterval(agenda,250)}else if(nueva)desdeCero();
+ (suena?ac.resume():ac.suspend()).then(agenda).catch(()=>{})}catch(e){}};
+$('musica').onclick=()=>{if(fase==='sonando'&&yt){suena?yt.pauseVideo():yt.playVideo();return}suena=ac?!suena:true;$('musica').setAttribute('aria-pressed',suena);musica()};
+document.addEventListener('visibilitychange',()=>{if(!ac)return;(document.hidden||!suena?ac.suspend():ac.resume()).catch(()=>{})});
+
+
+
+/* Abrir el regalo */
+const entra=()=>{est.abierto=true;document.body.classList.remove('cerrado');$('dentro').inert=false};
+$('regalo').onclick=()=>{if(est.abierto)return;suena=true;$('musica').setAttribute('aria-pressed',true);musica(true);vibra([30,60,40]);$('portada').classList.add('abre');est.abierto=true;
+ const[x,y]=centro($('regalo'));estalla(x,y-20,quieto?8:46);setTimeout(()=>estalla(x,y-80,quieto?0:30,'c'),350);
+ setTimeout(()=>{entra();scrollTo(0,0);$('portada').classList.add('sale');$('titulo').focus({preventScroll:true})},quieto?100:1250);
+ setTimeout(()=>{$('portada').style.display='none'},quieto?200:2250)};
+$('denuevo').onclick=()=>{if(yt)yt.pauseVideo();guardar();const p=$('portada');p.style.display='';p.classList.remove('abre','sale');est.abierto=false;$('dentro').inert=true;document.body.classList.add('cerrado');scrollTo(0,0);$('regalo').focus({preventScroll:true})};
+
+/* Esferas */
+const R=['#ff9ccb','#ff2f92'],O=['#fff3b8','#ffc93d'],P=['#d7c2ff','#8b4dff'],B=['#ffffff','#8ff0e2'];
+const esf=[[160,122,R,'Tu risa','La extraño. Es de esas que arreglan cualquier día malo.'],
+[212,192,O,'Conversar contigo','Extraño hablar contigo sin mirar la hora.'],
+[118,210,B,'Vale por un café','Donde tú quieras y cuando tú quieras. No vence nunca.'],
+[178,276,P,'Un secreto','Cuando veo algo lindo, lo primero que pienso es en mostrártelo.'],
+[254,300,R,'Un deseo','Que la vida te trate tan bonito como tú tratas a los demás.'],
+[90,350,O,'Un brindis','Por todo lo lindo que vivimos. Eso se queda conmigo.'],
+[216,362,B,'Gracias','Por ser como eres. Así de simple.']];
+const nada=['Todavía falta','Abre las siete esferas y la estrella se prende sola.'],
+ premio=['La estrella es tuya','Porque eres de las cosas más lindas que me han pasado.'];
+$('pinote').insertAdjacentHTML('beforeend',esf.map((e,i)=>`<button data-i="${i}" id="esfera${i}" aria-label="Esfera ${i+1}" style="left:${e[0]/3.4}%;top:${e[1]/4.3}%"><span class="bola" style="--c1:${e[2][0]};--c2:${e[2][1]};animation-delay:-${i*.5}s"></span></button>`).join('')
+ +`<button id="estrella" aria-label="La estrella" style="left:50%;top:${40/4.3}%"><svg viewBox="0 0 24 24"><path d="M12 1.500l3.100 6.700 7.300.9-5.400 5 1.400 7.200L12 17.700l-6.400 3.600L7 14.100l-5.400-5 7.300-.9z"/></svg></button>`);
+const dice=([a,b])=>{const m=$('mensaje');m.replaceChildren(Object.assign(document.createElement('strong'),{textContent:a}),Object.assign(document.createElement('span'),{textContent:b}))};
+const cuenta=()=>{const n=est.vistas.length;$('cuenta').textContent=n<7?`${n} de 7 abiertas`:'Toca la estrella';est.vistas.forEach(i=>$('esfera'+i).classList.add('vista'));$('estrella').classList.toggle('lista',n>6)};
+$('pinote').onclick=e=>{const b=e.target.closest('button');if(!b)return;const[x,y]=centro(b);
+ if(b.id==='estrella'){if(est.vistas.length<7)return dice(nada);dice(premio);$('cuenta').textContent='7 de 7 abiertas';estalla(x,y,60);vibra([40,40,80]);return}
+ const i=+b.dataset.i;dice(esf[i].slice(3));vibra(20);
+ if(!est.vistas.includes(i)){est.vistas.push(i);estalla(x,y,12);cuenta();if(est.vistas.length===7){const[a,c]=centro($('estrella'));setTimeout(()=>estalla(a,c,40,'e'),500)}}};
+
+/* Tocar a los angelitos */
+for(const i of[0,1])$('ang'+i).onclick=e=>{const b=e.currentTarget,[x,y]=centro(b);b.classList.remove('salta');void b.offsetWidth;b.classList.add('salta');estalla(x,y,18,i?'c':'e');vibra(25)};
+
+/* Abrazo */
+let p=0,aprieta=false,listo=false,ta=0;const h=$('cora');
+const paso=t=>{const dt=Math.min(t-ta,60);ta=t;p=Math.max(0,Math.min(1,p+(aprieta?dt/3200:-dt/900)));h.style.setProperty('--p',p);
+ if(aprieta)$('abtxt').textContent=p<.35?'Acércate…':p<.75?'Más cerquita…':'Ya casi…';
+ if(p>=1){listo=true;aprieta=false;h.classList.add('late');$('abtxt').textContent='Abrazo entregado. Guárdalo para cuando te haga falta.';const[x,y]=centro(h);estalla(x,y,60,'c');vibra([60,80,60,80,120]);return}
+ if(p>0||aprieta)requestAnimationFrame(paso);else $('abtxt').textContent='Si quieres uno, pon el dedo en el corazón y no lo sueltes.'};
+const baja=()=>{if(listo){const[x,y]=centro(h);estalla(x,y,20,'c');vibra(40);return}if(aprieta)return;aprieta=true;vibra(20);if(p===0){ta=performance.now();requestAnimationFrame(paso)}};
+const suelta=()=>{aprieta=false};
+h.addEventListener('pointerdown',e=>{try{h.setPointerCapture(e.pointerId)}catch(_){}baja()});
+for(const x of['pointerup','pointercancel','blur'])h.addEventListener(x,suelta);
+h.addEventListener('contextmenu',e=>e.preventDefault());
+h.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();baja()}});h.addEventListener('keyup',suelta);
+
+/* Final */
+$('lanza').onclick=()=>{for(let i=0;i<(quieto?1:4);i++)setTimeout(()=>estalla(W*(.2+Math.random()*.6),H*(.15+Math.random()*.35),26),i*260)};
+$('final').addEventListener('click',e=>{if(!e.target.closest('button'))estalla(e.clientX,e.clientY,22)});
+
+/* Conserva el avance si la página se actualiza */
+const hot=window.claude?.hot;
+const parte=d=>{if(d?.vistas)est.vistas=d.vistas.filter(i=>esf[i]);cuenta();if(d?.abierto){entra();$('portada').style.display='none'}};
+hot?.snapshot?.(()=>est);
+hot?.ready?hot.ready(parte):parte(hot?.data);
+}
+</script>
+</body>
+</html>
